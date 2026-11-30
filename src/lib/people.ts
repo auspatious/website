@@ -2,6 +2,7 @@ import type { Picture } from '@sveltejs/enhanced-img';
 import alex from '$lib/assets/images/alex3.jpg?enhanced';
 import will from '$lib/assets/images/will.jpg?enhanced';
 import caitlin from '$lib/assets/images/caitlin.jpg?enhanced';
+import oliver from '$lib/assets/images/oliver.png?enhanced';
 
 export type Person = {
   slug: string;
@@ -57,6 +58,20 @@ export const people: Person[] = [
       'Caitlin is a Senior Data Scientist specialising in machine learning and analytics for Earth observation, with a passion for helping people understand the planet we live on. Her background in physics makes her an excellent problem solver and she relishes the challenge of drawing out meaningful insights from complex data.',
       'During her career, Caitlin has built machine learning and data processing pipelines across Australia, Africa, and Antarctica, with a focus on environmental monitoring. She takes pride in her empathetic approach to understanding user needs, building tailored solutions that solve the challenges people are facing.',
       'Caitlin cares deeply about helping others develop their knowledge and skills, and she excels in designing and delivering hands-on training workshops that teach participants to apply Earth observation concepts and tools in their work.'
+    ]
+  },
+  {
+    slug: 'oliver-roick',
+    name: 'Oliver Roick',
+    title: 'Senior Front-end Engineer',
+    image: oliver,
+    linkedin: 'https://www.linkedin.com/in/oliverroick/',
+    cv: '/cv/oliver-roick.pdf',
+    location: { name: 'Victoria', bbox: [138.28, -35.16, 138.94, -34.63] },
+    bio: [
+      'Oliver is a Senior Front-end Engineer at Auspatious. Leveraging his background in Geography and more than ten years of experience in software development, Oliver builds web applications that help people create and understand geographic data.',
+      'Prior to joining Auspatious, Oliver worked in academia and the non-profit sector. He built tools to document and report on land and property rights of marginalised people, to support community and participatory mapping, and to better understand the impact of human actions on the environment.',
+      'Oliver is passionate about crafting user-focused software that solves real problems, turning fussy ideas into well-designed and useful products.'
     ]
   }
 ];
