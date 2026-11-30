@@ -435,10 +435,10 @@
   <div class="flex flex-wrap justify-center gap-8 md:justify-end">
     {#each people as person, i (person.name)}
       <div
-        class="flex w-64 cursor-pointer flex-col overflow-hidden rounded-xl bg-black shadow-lg transition-shadow duration-300 md:flex-row {expandedPerson ===
+        class="cursor-pointer overflow-hidden rounded-xl bg-black shadow-lg transition-shadow duration-300 {expandedPerson ===
         i
-          ? '!w-full md:min-h-64 md:flex-1'
-          : 'md:h-64 hover:scale-105'} hover:shadow-2xl"
+          ? 'w-full md:w-auto md:flex'
+          : 'w-64 h-64 hover:scale-105'} hover:shadow-2xl"
         onclick={() => togglePerson(i)}
         onkeydown={(e) => e.key === 'Enter' && togglePerson(i)}
         role="button"
@@ -446,7 +446,7 @@
         use:closeOnOutside
       >
         <div
-          class="flex h-64 w-full shrink-0 flex-col items-center justify-between p-6 text-center text-white md:h-auto md:min-h-64 md:w-64 md:items-start md:text-left"
+          class="w-full md:w-64 flex flex-col items-center justify-between p-6 text-center text-white md:h-auto md:items-start md:text-left"
         >
           <div class="h-24 w-24 overflow-hidden rounded-full">
             <enhanced:img src={person.image} alt={person.name} class="h-full w-full object-cover" />
@@ -476,9 +476,9 @@
             </div>
           </div>
         </div>
-        <div class="overflow-hidden {expandedPerson === i ? 'flex-1' : 'hidden'}">
+        <div class="{expandedPerson === i ? 'w-full md:w-96 block' : 'hidden'}">
           <div
-            class="border-t border-white/10 px-5 py-6 text-base text-white md:min-w-64 md:border-t-0 md:border-l"
+            class="border-t border-white/10 px-5 py-6 text-base text-white md:border-t-0 md:border-l"
           >
             {#each person.bio as paragraph (paragraph)}
               <p class="mb-3">{paragraph}</p>
